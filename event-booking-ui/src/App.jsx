@@ -20,7 +20,7 @@ function Navigation({ user, onLogout }) {
     <nav className="navbar">
       <Link to="/" className="nav-logo">
         <Ticket size={28} />
-        <span>EventFlow</span>
+        <span>EventFlow_</span>
       </Link>
       <div className="nav-links">
         <Link to="/" className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}>
